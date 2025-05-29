@@ -1,4 +1,4 @@
-We are a team of experienced developers from Europe, specializing in the creation of various types of software: from client-server solutions and web applications to desktop and mobile applications.
+We are a team of experienced European developers specializing in the design and development of software across web, desktop, and mobile platforms.
 
 In our work, we use the following programming languages: Java (our primary language), Flutter (for mobile applications), and TypeScript (for web browsers).
 
