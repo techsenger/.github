@@ -1,7 +1,7 @@
-We are a team of experienced European developers specializing in the design and development of software for web, desktop, and mobile platforms.
+We are a team of experienced European developers specializing in the design and development of business software for web, mobile, and desktop platforms.
 
-We use the following programming languages in our work: Java (our primary language), TypeScript (Web), and Dart (Flutter).
+Our primary technologies are Java, Python, TypeScript, and Dart.
 
-We are involved in both developing our own projects and working on custom orders, offering solutions tailored to your needs.
+We work on custom projects, delivering solutions tailored to your needs. We also develop our own products, including open-source software.
 
-If you have an interesting project or task that we can help with, feel free to reach out. We are always open to new ideas and ready for collaboration.
+If you have a project or task we can help with, feel free to get in touch. We are always open to new ideas and welcome opportunities to collaborate.
