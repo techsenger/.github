@@ -1,4 +1,4 @@
-We are a team of experienced European developers specializing in the design and development of business software for web, mobile, and desktop platforms.
+We are a team of experienced European developers specializing in the design and development of business software for web, mobile and desktop platforms.
 
 Our primary technologies are Java, Python, TypeScript, and Dart.
 
